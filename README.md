@@ -56,3 +56,5 @@ CBOW implementation with animation visualizing the process of training.
 
 Implementation of classic transformer architecture in Jax. No training, just the model.  
 
+![Attention Layer](./attention.drawio.svg)
+
